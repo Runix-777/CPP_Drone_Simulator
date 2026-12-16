@@ -18,7 +18,7 @@ Tuning a PID on real hardware means crashed props and broken frames. This simula
 
 > **Status:** the physical model and the entity architecture are in place. The PID controllers are **not implemented yet**: the current demo drives the drone with scripted open-loop inputs. Closing the loop is the next step.
 
-> **About the graphics:** the 3D viewer (Raylib) is only a development aid used to *see* what the algorithms do, not a product. It is deliberately minimal (boxes on a flat ground) and its code is **not published** in this repository. The GIF above is a recording of it.
+> **About the graphics:** the 3D viewer (Raylib) is only a development aid used to *see* what the algorithms do, not a product. It is deliberately minimal (boxes on a flat ground) with no effort put into the scenery. The GIF above is a recording of it, and the code that produced it is in [tests/drone/test_drone_showcase.cpp](tests/drone/test_drone_showcase.cpp).
 
 ---
 
@@ -177,7 +177,7 @@ CMakeLists.txt
 * A C++17 compiler (GCC / Clang)
 * [CMake](https://cmake.org/) 3.10+
 * [GLM](https://github.com/g-truc/glm) for vector, matrix and rotation math
-* [Raylib](https://www.raylib.com/) (only needed for the optional development viewer, which is not part of this repository)
+* [Raylib](https://www.raylib.com/) for the minimal development viewer (`Drone::draw()` and the showcase window)
 
 ---
 
