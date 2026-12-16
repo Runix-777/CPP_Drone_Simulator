@@ -1,0 +1,3 @@
+/home/dimitrunix_777/projects/CPP_Drone_Simulator/build/CMakeFiles/CPP_Drone_Simulator.dir
+/home/dimitrunix_777/projects/CPP_Drone_Simulator/build/CMakeFiles/edit_cache.dir
+/home/dimitrunix_777/projects/CPP_Drone_Simulator/build/CMakeFiles/rebuild_cache.dir
