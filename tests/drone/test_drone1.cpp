@@ -20,7 +20,6 @@ int main() {
     // Create a drone with the initialized rotors
     Drone drone(glm::vec3(0.0f, 0.0f, 0.0f), glm::vec3(0.0f, 0.0f, 0.0f), 0.500f, 0.5f, rotors);
 
-    // Send control inputs to the drone
     
 
     return 0;

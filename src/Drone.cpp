@@ -67,9 +67,7 @@ void Drone::update(float dt) {
         total_pitch_roll_torque += glm::cross(rotor.getLocalOffset(), glm::vec3(0.0f, 0.0f, rotor.getCurrentThrust()));
         total_yaw_torque += glm::vec3(0.0f, 0.0f, rotor.getCurrentTorque());
     }
-    std::cout << "Fthrust_local: " << Fthrust_local.x << ", " << Fthrust_local.y << ", " << Fthrust_local.z << std::endl;
-    std::cout << "total_pitch_roll_torque: " << total_pitch_roll_torque.x << ", " << total_pitch_roll_torque.y << ", " << total_pitch_roll_torque.z << std::endl;
-    std::cout << "total_yaw_torque: " << total_yaw_torque.x << ", " << total_yaw_torque.y << ", " << total_yaw_torque.z << std::endl;
+
     float totalMass = ComputeTotalMass(); // Compute total mass including rotors
     // Compute all forces acting on the drone
     // Convert local thrust to world coordinates    

@@ -1,6 +1,7 @@
 #include "raylib.h"
 #include "rlgl.h"
-
+#include <chrono>
+#include <thread>
 #include <glm/glm.hpp>
 #include <iostream>
 
@@ -42,10 +43,11 @@ int main(void)
 
     // Create a drone with the initialized rotors
     Drone drone(glm::vec3(0.0f, 0.0f, 15.0f), glm::vec3(0.0f, 20.0f, 0.0f), 0.500f, 0.5f, rotors);
-    drone.setControlInputs(0.8f, 0.0f, 0.0f, 0.0f);
+    drone.setControlInputs(1.0f, 0.0f, 0.0f, 0.0f);
+    std::this_thread::sleep_for(std::chrono::seconds(5));
     while (!WindowShouldClose()) {
         // Update drone
-        drone.update(0.01);
+        drone.update(0.01f);
         
         // Draw
         BeginDrawing();
